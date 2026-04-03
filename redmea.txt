@@ -1,0 +1,124 @@
+# 📊 Netflix Data Analysis Project
+
+## 🧾 Project Overview
+
+This project focuses on analyzing a Netflix dataset using Python.
+The main objective is to clean the data, explore it, and create visualizations to identify trends and insights about Netflix content.
+
+---
+
+## 🎯 Objectives
+
+* Import and explore the dataset
+* Clean and preprocess the data
+* Handle missing values and duplicates
+* Standardize formats (dates, categories)
+* Perform exploratory data analysis (EDA)
+* Create visualizations to answer business questions
+
+---
+
+## 🛠️ Tools & Technologies
+
+* Python
+* Pandas
+* Seaborn
+* Matplotlib
+* Jupyter Notebook / VS Code
+
+---
+
+## 📁 Project Structure
+
+```
+Netflix_Analysis_Project/
+│
+├── data/
+│   └── netflix_titles.csv
+│
+├── notebooks/
+│   └── analysis.ipynb
+│
+├── src/
+│   └── (optional scripts)
+│
+└── README.md
+```
+
+---
+
+## 🔍 Data Preparation
+
+The following steps were applied:
+
+* Handling missing values:
+
+  * Replaced with "Unknown" or "Not Rated"
+  * Dropped rows with missing critical values (e.g. date_added)
+* Removed duplicates
+* Converted `date_added` to datetime format
+* Created derived columns like `year_added`
+
+---
+
+## 📊 Key Analyses & Visualizations
+
+### 1. Distribution by Rating
+
+* Count of contents by age classification
+
+### 2. Movies vs TV Shows
+
+* Comparison between types of content
+
+### 3. Content Added per Year
+
+* Evolution of Netflix catalog over time
+
+### 4. Evolution: Movies vs Series
+
+* Trend comparison between movies and TV shows
+
+### 5. Series (2011–2021)
+
+* Number of TV shows added during this period
+
+### 6. Production by Country
+
+* Top countries producing content
+
+### 7. Country vs Rating
+
+* Distribution of content by country and age classification
+
+### 8. Genre Analysis
+
+* Most common genres using `listed_in`
+
+### 9. Most Frequent Content
+
+* Identification of dominant categories
+
+---
+
+## 📈 Insights
+
+* Movies dominate the platform compared to TV Shows
+* Significant growth in content after 2015
+* Certain countries (e.g., USA, India) produce the majority of content
+* Some genres are much more frequent than others
+
+---
+
+## ⚠️ Notes
+
+* Visualizations are kept simple for learning purposes
+* Focus is on understanding data manipulation and analysis
+
+---
+
+## 🚀 Future Improvements
+
+* Build an interactive dashboard (Power BI)
+* Perform deeper analysis (correlations, clustering)
+* Automate data pipeline
